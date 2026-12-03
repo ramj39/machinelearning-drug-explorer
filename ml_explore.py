@@ -45,7 +45,7 @@ reference_drugs = {
      "PubChem" : "123619",
     "Indications: Symptomatic treatment of osteoarthritis, rheumatoid arthritis"
 },
-
+}
 
 # Dropdown for drug selection
 selected_drug = st.selectbox("Select a reference drug:", list(reference_drugs.keys()))
