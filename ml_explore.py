@@ -38,8 +38,14 @@ reference_drugs = {
         "chembl": "CHEMBL941",
         "pubchem": "123631",
         "indication": "EGFR inhibitor for non‑small cell lung cancer"
-    }
-}
+    },
+    "etoricoxib:{
+     "SMILES": "CC1=NC=C(C=C1)C1=C(C=C(Cl)C=N1)C1=CC=C(C=C1)S(C)(=O)=O",
+     "ChEMBL" : "CHEMBL416146",
+     "PubChem" : "123619",
+    "Indications: Symptomatic treatment of osteoarthritis, rheumatoid arthritis"
+},
+
 
 # Dropdown for drug selection
 selected_drug = st.selectbox("Select a reference drug:", list(reference_drugs.keys()))
