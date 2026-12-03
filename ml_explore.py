@@ -45,8 +45,98 @@ reference_drugs = {
     "pubchem": "123619",
     "indication": "Symptomatic treatment of osteoarthritis, rheumatoid arthritis"
 },
-}
+        "Aspirin (NSAID)": {
+        "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+        "chembl": "CHEMBL25",
+        "pubchem": "2244",
+        "indication": "Pain, fever, inflammation, antiplatelet therapy"
+    },
 
+    "Paracetamol (Analgesic)": {
+        "smiles": "CC(=O)NC1=CC=C(O)C=C1",
+        "chembl": "CHEMBL112",
+        "pubchem": "1983",
+        "indication": "Pain and fever"
+    },
+
+    "Ibuprofen (NSAID)": {
+        "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+        "chembl": "CHEMBL521",
+        "pubchem": "3672",
+        "indication": "Pain, inflammation, arthritis"
+    },
+
+    "Diclofenac (NSAID)": {
+        "smiles": "OC(=O)CC1=CC=CC=C1NC2=C(Cl)C=CC=C2Cl",
+        "chembl": "CHEMBL139",
+        "pubchem": "3033",
+        "indication": "Pain and inflammatory disorders"
+    },
+
+    "Metformin (Antidiabetic)": {
+        "smiles": "CN(C)C(=N)NC(=N)N",
+        "chembl": "CHEMBL1431",
+        "pubchem": "4091",
+        "indication": "Type 2 diabetes mellitus"
+    },
+
+    "Amlodipine (Calcium Channel Blocker)": {
+        "smiles": "CCOC(=O)C1=C(C)NC(C)=C(C1C2=CC=CC=C2Cl)C(=O)OC",
+        "chembl": "CHEMBL1308",
+        "pubchem": "2162",
+        "indication": "Hypertension and angina"
+    },
+
+    "Atorvastatin (Statin)": {
+        "smiles": "CC(C)C1=C(C(=O)NC2=CC=CC=C2)N(CC3=CC=CC=C3)C=C1",
+        "chembl": "CHEMBL1487",
+        "pubchem": "60823",
+        "indication": "Hypercholesterolemia"
+    },
+
+    "Losartan (ARB)": {
+        "smiles": "CC1=NN(N=N1)CC2=CC=C(C=C2)C3=CC=CC=C3Cl",
+        "chembl": "CHEMBL580",
+        "pubchem": "3961",
+        "indication": "Hypertension"
+    },
+
+    "Omeprazole (PPI)": {
+        "smiles": "COC1=CC=C(C=C1)S(=O)CC2=NC3=C(N2)C=CC=C3OC",
+        "chembl": "CHEMBL1503",
+        "pubchem": "4594",
+        "indication": "GERD and peptic ulcer disease"
+    },
+
+    "Amoxicillin (Antibiotic)": {
+        "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(N)=O)C(=O)N2[C@H]1C(O)=O",
+        "chembl": "CHEMBL1082",
+        "pubchem": "33613",
+        "indication": "Bacterial infections"
+    },
+
+    "Ciprofloxacin (Antibiotic)": {
+        "smiles": "CC1CN(CCN1)C2=NC3=C(C=CC(=C3C(=O)C(=O)O)F)N=C2",
+        "chembl": "CHEMBL8",
+        "pubchem": "2764",
+        "indication": "Broad-spectrum antibiotic"
+    },
+
+    "Fluoxetine (SSRI)": {
+        "smiles": "CNCCC(OCC1=CC=CC=C1)C2=CC=C(C=C2)F",
+        "chembl": "CHEMBL41",
+        "pubchem": "3386",
+        "indication": "Depression and anxiety disorders"
+    },
+
+    "Diazepam (Benzodiazepine)": {
+        "smiles": "CN1C(=O)CN=C(C2=CC=CC=C2Cl)C3=CC=CC=C31",
+        "chembl": "CHEMBL12",
+        "pubchem": "3016",
+        "indication": "Anxiety, seizures, muscle spasm"
+   
+}
+}
 
 # Dropdown for drug selection
 selected_drug = st.selectbox("Select a reference drug:", list(reference_drugs.keys()))
