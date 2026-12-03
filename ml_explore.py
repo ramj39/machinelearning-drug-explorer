@@ -43,7 +43,7 @@ reference_drugs = {
      "SMILES": "CC1=NC=C(C=C1)C1=C(C=C(Cl)C=N1)C1=CC=C(C=C1)S(C)(=O)=O",
      "ChEMBL" : "CHEMBL416146",
      "PubChem" : "123619",
-    "Indications: Symptomatic treatment of osteoarthritis, rheumatoid arthritis"
+    "Indications: "Symptomatic treatment of osteoarthritis, rheumatoid arthritis"
 },
 }
 
